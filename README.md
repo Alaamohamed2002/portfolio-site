@@ -67,7 +67,7 @@ The project focuses on MRI image processing, user authentication, role-based acc
 * Role-Based Access Control
 
 **Repository:**
-Coming Soon
+https://github.com/deiaamohamed/Brain-Scan-Hub
 
 **Live Demo:**
 Coming Soon
@@ -176,7 +176,7 @@ A football-themed frontend project created to practice visual design, responsive
 * Custom visual design
 
 **Live Demo:**
-Coming Soon
+https://alaamohamed2002.github.io/Frontend-Projects/AlahlyWebsiteTest/
 
 **Repository:**
 https://github.com/Alaamohamed2002/Frontend-Projects
@@ -301,7 +301,7 @@ Portfolio/
 | BlueTech       | [Live Demo](https://alaamohamed2002.github.io/Frontend-Projects/BlueTech/)      |
 | Alaa-DASH      | [Live Demo](https://alaamohamed2002.github.io/Frontend-Projects/Alaa-DASH/)     |
 | Brain Scan Hub | Coming Soon                                                                     |
-| AlAhly Website | Coming Soon                                                                     |
+| AlAhly Website | [Live Demo](https://alaamohamed2002.github.io/Frontend-Projects/AlahlyWebsiteTest/) |
 
 ---
 

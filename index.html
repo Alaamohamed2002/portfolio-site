@@ -1,480 +1,391 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Alaa Mohamed — Frontend Developer and Junior Backend Developer specializing in responsive interfaces and Django applications.">
-    <meta name="theme-color" content="#070a12">
-    <title>Alaa Mohamed | Frontend Developer — Junior Backend (Django)</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alaa Mohamed — Frontend Developer &amp; Junior Django Backend</title>
+<meta name="description" content="Alaa Mohamed is a frontend developer with a backend foundation in Python and Django. Selected work: MediScan, Brain Scan Hub, Kemet-Constructing, TaskFlow and more.">
+<meta name="author" content="Alaa Mohamed">
+<meta name="theme-color" content="#06070d">
+<link rel="canonical" href="https://alaamohamed2002.github.io/portfolio-site/">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alaa Mohamed — Frontend Developer &amp; Junior Django Backend">
+<meta property="og:description" content="Responsive interfaces in HTML, CSS and JavaScript. Django applications from database to interface. Open to remote frontend, Django and full-stack roles.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
-    <link rel="shortcut icon" href="img/code.svg" type="image/x-icon">
-    <link rel="stylesheet" href="css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
-
 <body>
-    <div class="cursor-glow" aria-hidden="true"></div>
-    <div class="noise" aria-hidden="true"></div>
-    <div class="scroll-progress" aria-hidden="true"></div>
+<a class="skip" href="#work">Skip to content</a>
 
-    <header class="site-header" id="top">
-        <a class="brand" href="#top" aria-label="Alaa Mohamed home">
-            <span class="brand-mark">AM</span>
-            <span class="brand-copy">
-                <strong>Alaa Mohamed</strong>
-                <small>Frontend / Django</small>
-            </span>
-        </a>
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="#top" aria-label="Alaa Mohamed, back to top">
+      <span class="brand__mark" aria-hidden="true">A</span>
+      <span class="brand__txt">Alaa&nbsp;Mohamed</span>
+    </a>
+    <nav class="nav__links" id="nav-links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__end">
+      <a class="nav__gh" href="https://github.com/Alaamohamed2002" target="_blank" rel="noopener">
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+      <button class="nav__burger" id="burger" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
-        <nav class="desktop-nav" aria-label="Primary navigation">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
-        </nav>
+<main id="top">
 
-        <div class="header-actions">
-            <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme">
-                <i class="fas fa-sun"></i>
-            </button>
-            <a class="header-cta" href="#contact">Let's talk <i class="fas fa-arrow-up-right-from-square"></i></a>
-            <button class="menu-toggle icon-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </header>
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
 
-    <div class="mobile-menu" id="mobileMenu">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+    <div class="wrap hero__in">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span class="eyebrow__a">Frontend Developer</span><span class="sep" aria-hidden="true">/</span><span class="eyebrow__b">Junior Backend Developer (Django)</span></p>
+
+      <h1 class="hero__name" id="hero-title">Alaa <em>Mohamed</em></h1>
+
+      <p class="hero__lede">
+        I build responsive interfaces with HTML, CSS, JavaScript and Bootstrap, and Django
+        applications that go all the way from database to interface.
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn btn--solid" href="#work">See selected work</a>
+        <a class="btn btn--ghost" href="https://github.com/Alaamohamed2002" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--ghost" href="mailto:alaamohamed19072002@gmail.com">Email</a>
+      </div>
+
+      <dl class="hero__meta">
+        <div><dt>Based in</dt><dd>Assiut, Egypt</dd></div>
+        <div><dt>Degree</dt><dd>BSc Computer Science ’25</dd></div>
+        <div><dt>Looking for</dt><dd>Remote frontend / Django</dd></div>
+      </dl>
     </div>
 
-    <main>
-        <!-- HERO -->
-        <section class="hero section-shell" id="hero">
-            <div class="hero-grid"></div>
-            <div class="hero-orb orb-one"></div>
-            <div class="hero-orb orb-two"></div>
+    <a class="scroll-cue" href="#work" aria-label="Scroll to selected work">
+      <span class="scroll-cue__line" aria-hidden="true"></span>
+      <span class="scroll-cue__txt">Scroll</span>
+    </a>
+  </section>
 
-            <div class="container hero-inner">
-                <div class="hero-copy reveal">
-                    <p class="eyebrow"><span></span> Available for frontend & junior backend opportunities</p>
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>HTML5</span><span>CSS3</span><span>JavaScript ES6</span><span>Bootstrap</span><span>CSS Grid</span><span>Flexbox</span><span>Python</span><span>Django</span><span>Django REST Framework</span><span>SQLite</span><span>Git</span><span>Gemini API</span><span>ReportLab</span>
+      <span>HTML5</span><span>CSS3</span><span>JavaScript ES6</span><span>Bootstrap</span><span>CSS Grid</span><span>Flexbox</span><span>Python</span><span>Django</span><span>Django REST Framework</span><span>SQLite</span><span>Git</span><span>Gemini API</span><span>ReportLab</span>
+    </div>
+  </div>
 
-                    <h1>
-                        I build digital
-                        <span class="gradient-text">experiences</span>
-                        that feel alive.
-                    </h1>
+  <!-- ================= WORK ================= -->
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker"><span>01</span> Selected work</p>
+        <h2 id="work-title">Built end to end, <em>then shipped.</em></h2>
+        <p class="sec-head__sub">Seven projects from the last two years. Code is public, and the frontend builds have live demos you can click through.</p>
+      </div>
 
-                    <p class="hero-description">
-                        I'm <strong>Alaa Mohamed</strong>, a Frontend Developer and Junior Backend Developer
-                        working with HTML, CSS, JavaScript and Django to turn ideas into responsive,
-                        clean and user-friendly web experiences.
-                    </p>
+      <div class="work">
 
-                    <div class="hero-actions">
-                        <a class="btn btn-primary magnetic" href="#projects">
-                            Explore my work <i class="fas fa-arrow-down"></i>
-                        </a>
-                        <a class="btn btn-ghost magnetic" href="#contact">
-                            Get in touch <i class="fas fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-
-                    <div class="hero-meta">
-                        <a href="https://github.com/Alaamohamed2002" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="https://linkedin.com/in/alaa-mohamed-8326a72a6" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-linkedin-in"></i> LinkedIn
-                        </a>
-                        <span><i class="fas fa-location-dot"></i> Egypt</span>
-                    </div>
-                </div>
-
-                <!-- CSS 3D interactive object -->
-                <div class="hero-visual reveal" id="heroVisual" aria-label="Interactive 3D developer workspace">
-                    <div class="scene">
-                        <div class="orbit orbit-a"></div>
-                        <div class="orbit orbit-b"></div>
-                        <div class="orbit-dot dot-a"></div>
-                        <div class="orbit-dot dot-b"></div>
-
-                        <div class="floating-chip chip-html"><i class="fab fa-html5"></i> HTML</div>
-                        <div class="floating-chip chip-js"><i class="fab fa-js"></i> JS</div>
-                        <div class="floating-chip chip-python"><i class="fab fa-python"></i> Python</div>
-
-                        <div class="dev-card" id="devCard">
-                            <div class="dev-card-top">
-                                <div class="window-dots"><span></span><span></span><span></span></div>
-                                <span class="dev-file"><i class="fas fa-code"></i> portfolio.js</span>
-                            </div>
-                            <div class="code-lines">
-                                <div><b>01</b><span class="purple">const</span> developer <em>=</em> {</div>
-                                <div><b>02</b>&nbsp;&nbsp;name: <span class="green">'Alaa'</span>,</div>
-                                <div><b>03</b>&nbsp;&nbsp;role: <span class="green">'Frontend'</span>,</div>
-                                <div><b>04</b>&nbsp;&nbsp;backend: <span class="green">'Django'</span>,</div>
-                                <div><b>05</b>&nbsp;&nbsp;focus: <span class="green">'UI/UX'</span>,</div>
-                                <div><b>06</b>&nbsp;&nbsp;coffee: <span class="orange">true</span></div>
-                                <div><b>07</b>};</div>
-                            </div>
-                            <div class="dev-card-bottom">
-                                <span><i class="fas fa-circle"></i> building</span>
-                                <span>100%</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- MediScan -->
+        <article class="card card--wide reveal">
+          <a class="card__media" href="https://github.com/Alaamohamed2002/MediScan" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/thumbs/mediscan.webp" width="1200" height="750" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">MediScan</h3>
+              <p class="card__year">2026</p>
             </div>
-
-            <a class="scroll-hint" href="#about">
-                <span>Scroll to explore</span>
-                <i class="fas fa-arrow-down"></i>
-            </a>
-        </section>
-
-        <!-- ABOUT -->
-        <section class="section section-dark" id="about">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <p class="eyebrow"><span></span> About me</p>
-                    <h2>Design-minded.<br><span class="muted">Developer-focused.</span></h2>
-                </div>
-
-                <div class="about-layout">
-                    <div class="about-copy reveal">
-                        <p class="lead">
-                            I enjoy building responsive interfaces that are not only visually polished,
-                            but also practical, accessible and easy to use.
-                        </p>
-                        <p>
-                            My current focus is frontend development with a growing backend foundation in Django.
-                            I like taking a design or idea, breaking it into reusable components, then connecting
-                            the interface to real functionality.
-                        </p>
-
-                        <div class="about-tags">
-                            <span>Responsive UI</span>
-                            <span>Clean Code</span>
-                            <span>Interactive UX</span>
-                            <span>Django</span>
-                        </div>
-                    </div>
-
-                    <div class="stats-grid reveal">
-                        <div class="stat-card">
-                            <span class="stat-number" data-count="6">0</span>
-                            <span class="stat-label">Featured projects</span>
-                        </div>
-                        <div class="stat-card">
-                            <span class="stat-number">2025</span>
-                            <span class="stat-label">Computer Science graduate</span>
-                        </div>
-                        <div class="stat-card">
-                            <span class="stat-number">UI</span>
-                            <span class="stat-label">Frontend focus</span>
-                        </div>
-                        <div class="stat-card">
-                            <span class="stat-number">Django</span>
-                            <span class="stat-label">Backend direction</span>
-                        </div>
-                    </div>
-                </div>
+            <p class="card__role">Full stack · Django + JavaScript</p>
+            <ul class="card__list">
+              <li>Built both sides from scratch: a hand-written frontend in HTML, CSS and JavaScript, and a Django backend with a custom email-based user model, authentication, profile and account settings.</li>
+              <li>Prescription upload and AI extraction that turns a prescription image into structured medication records, a medication plan and a dose schedule.</li>
+              <li>Notification endpoints, a records archive, and PDF/TXT export with ReportLab.</li>
+            </ul>
+            <ul class="tags">
+              <li>Django</li><li>Python</li><li>JavaScript</li><li>Gemini API</li><li>ReportLab</li>
+            </ul>
+            <div class="card__links">
+              <a class="link" href="https://github.com/Alaamohamed2002/MediScan" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+              <a class="link link--quiet" href="https://alaamohamed2002.github.io/Frontend-Projects/MediScan/" target="_blank" rel="noopener">Frontend preview <span aria-hidden="true">↗</span></a>
             </div>
-        </section>
+          </div>
+        </article>
 
-        <!-- PROJECTS -->
-        <section class="section projects-section" id="projects">
-            <div class="container">
-                <div class="section-heading projects-heading reveal">
-                    <div>
-                        <p class="eyebrow"><span></span> Selected work</p>
-                        <h2>A few things I've <span class="gradient-text">built.</span></h2>
-                    </div>
-                    <p class="section-note">Real projects only — demos are linked where available.</p>
-                </div>
-
-                <div class="project-grid">
-                    <!-- Brain Scan Hub -->
-                    <article class="project-card project-featured tilt-card reveal">
-                        <div class="project-media">
-                            <img src="img/GP_image.jpg" alt="Brain Scan Hub project preview" loading="lazy">
-                            <span class="project-index">01</span>
-                            <span class="project-status">Graduation Project</span>
-                        </div>
-                        <div class="project-content">
-                            <div class="project-title-row">
-                                <div>
-                                    <p class="project-kicker">Django / Medical MRI</p>
-                                    <h3>Brain Scan Hub</h3>
-                                </div>
-                                <i class="fas fa-arrow-up-right-from-square project-arrow"></i>
-                            </div>
-                            <p>
-                                A Django-based MRI analysis web application for doctors and staff, including
-                                authentication, patient management, MRI upload and ML-based analysis workflows.
-                            </p>
-                            <div class="tech-list">
-                                <span>Django</span><span>Python</span><span>ML</span><span>Responsive UI</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/deiaamohamed/Brain-Scan-Hub" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-github"></i> View code
-                                </a>
-                                <span class="coming-soon">Live demo · Coming soon</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- TaskFlow -->
-                    <article class="project-card tilt-card reveal">
-                        <div class="project-media project-placeholder taskflow-preview">
-                            <img src="img/taskflow-project.png" alt="Taskflow project preview" loading="lazy">
-                            <span class="project-index">02</span>
-                            <span class="project-status">New</span>
-                        </div>
-                        <div class="project-content">
-                            <div class="project-title-row">
-                                <div>
-                                    <p class="project-kicker">HTML / CSS / JavaScript</p>
-                                    <h3>TaskFlow</h3>
-                                </div>
-                                <i class="fas fa-arrow-up-right-from-square project-arrow"></i>
-                            </div>
-                            <p>
-                                A smart task management dashboard with task creation, Local Storage persistence,
-                                priority and date filters, plus task statistics.
-                            </p>
-                            <div class="tech-list">
-                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Local Storage</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://alaamohamed2002.github.io/Frontend-Projects/workflow_Task/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-globe"></i> Live demo
-                                </a>
-                                <a href="https://github.com/Alaamohamed2002/Frontend-Projects" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-github"></i> Code
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- MediScan -->
-                    <article class="project-card tilt-card reveal">
-                        <div class="project-media">
-                            <img src="img/mediScan-image.png" alt="MediScan project preview" loading="lazy">
-                            <span class="project-index">03</span>
-                            <span class="project-status">Web App</span>
-                        </div>
-                        <div class="project-content">
-                            <div class="project-title-row">
-                                <div>
-                                    <p class="project-kicker">Django / Healthcare</p>
-                                    <h3>MediScan</h3>
-                                </div>
-                                <i class="fas fa-arrow-up-right-from-square project-arrow"></i>
-                            </div>
-                            <p>
-                                A healthcare web application project focused on prescription and medication
-                                management workflows, with a responsive user interface.
-                            </p>
-                            <div class="tech-list">
-                                <span>Django</span><span>Python</span><span>JavaScript</span><span>UI</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://alaamohamed2002.github.io/Frontend-Projects/MediScan/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-globe"></i> Live demo
-                                </a>
-                                 <a href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/MediScan" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-github"></i> Code
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- BlueTech -->
-                    <article class="project-card tilt-card reveal">
-                        <div class="project-media">
-                            <img src="img/BlueTech-image.png" alt="BlueTech landing page preview" loading="lazy">
-                            <span class="project-index">04</span>
-                            <span class="project-status">Landing Page</span>
-                        </div>
-                        <div class="project-content">
-                            <div class="project-title-row">
-                                <div>
-                                    <p class="project-kicker">Frontend / Business UI</p>
-                                    <h3>BlueTech</h3>
-                                </div>
-                                <i class="fas fa-arrow-up-right-from-square project-arrow"></i>
-                            </div>
-                            <p>
-                                A professional business landing page with service sections, pricing,
-                                responsive layouts and a clean visual hierarchy.
-                            </p>
-                            <div class="tech-list">
-                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://alaamohamed2002.github.io/Frontend-Projects/BlueTech/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-globe"></i> Live demo
-                                </a>
-                                <a href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/BlueTech" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-github"></i> Code
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Dashboard -->
-                    <article class="project-card tilt-card reveal">
-                        <div class="project-media">
-                            <img src="img/Dashboard-image.png" alt="Admin Dashboard UI preview" loading="lazy">
-                            <span class="project-index">05</span>
-                            <span class="project-status">Dashboard UI</span>
-                        </div>
-                        <div class="project-content">
-                            <div class="project-title-row">
-                                <div>
-                                    <p class="project-kicker">Frontend UI Kit</p>
-                                    <h3>Admin Dashboard UI</h3>
-                                </div>
-                                <i class="fas fa-arrow-up-right-from-square project-arrow"></i>
-                            </div>
-                            <p>
-                                A responsive admin dashboard interface built around grid layouts,
-                                tables, charts styling, sidebar navigation and clean visual structure.
-                            </p>
-                            <div class="tech-list">
-                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://alaamohamed2002.github.io/Frontend-Projects/Alaa-DASH/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-globe"></i> Live demo
-                                </a>
-                                <a href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/Alaa-DASH" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-github"></i> Code
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- AlAhly -->
-                    <article class="project-card tilt-card reveal">
-                        <div class="project-media">
-                            <img src="img/Alahly-project.png" alt="AlAhly club website preview" loading="lazy">
-                            <span class="project-index">06</span>
-                            <span class="project-status">Frontend Project</span>
-                        </div>
-                        <div class="project-content">
-                            <div class="project-title-row">
-                                <div>
-                                    <p class="project-kicker">Sports / UI</p>
-                                    <h3>AlAhly Club Website</h3>
-                                </div>
-                                <i class="fas fa-arrow-up-right-from-square project-arrow"></i>
-                            </div>
-                            <p>
-                                A football club themed frontend project featuring responsive layouts,
-                                visual sections, interactive galleries and CSS animation work.
-                            </p>
-                            <div class="tech-list">
-                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Animations</span>
-                            </div>
-                            <div class="project-links">
-                                 <a href="https://alaamohamed2002.github.io/Frontend-Projects/AlahlyWebsiteTest/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-globe"></i> Live demo
-                                </a>
-                                <a href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/AlahlyWebsiteTest" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-github"></i> View code
-                                </a>
-                                
-                            </div>
-                        </div>
-                    </article>
-                </div>
+        <!-- Brain Scan Hub -->
+        <article class="card reveal">
+          <div class="card__media card__media--art">
+            <img src="assets/thumbs/brain-scan.svg" width="1200" height="750" alt="" loading="lazy" decoding="async">
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Brain Scan Hub</h3>
+              <p class="card__year">2025</p>
             </div>
-        </section>
-
-        <!-- SKILLS -->
-        <section class="section section-dark" id="skills">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <p class="eyebrow"><span></span> Toolkit</p>
-                    <h2>Technologies I <span class="gradient-text">work with.</span></h2>
-                </div>
-
-                <div class="skills-layout">
-                    <div class="skill-panel reveal">
-                        <div class="skill-panel-icon"><i class="fas fa-laptop-code"></i></div>
-                        <h3>Frontend</h3>
-                        <p>Building responsive, interactive and clean user interfaces.</p>
-                        <div class="skill-pills">
-                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>Responsive Design</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-panel reveal">
-                        <div class="skill-panel-icon"><i class="fab fa-python"></i></div>
-                        <h3>Backend</h3>
-                        <p>Growing backend skills with Python and the Django ecosystem.</p>
-                        <div class="skill-pills">
-                            <span>Python</span><span>Django</span><span>REST API</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-panel reveal">
-                        <div class="skill-panel-icon"><i class="fas fa-screwdriver-wrench"></i></div>
-                        <h3>Tools & workflow</h3>
-                        <p>Using practical tools to build, test and maintain projects.</p>
-                        <div class="skill-pills">
-                            <span>Git</span><span>GitHub</span><span>VS Code</span><span>Teamwork</span>
-                        </div>
-                    </div>
-                </div>
+            <p class="card__role">Graduation project · team · my part was the backend</p>
+            <ul class="card__list">
+              <li>Backend of a medical MRI analysis platform: authentication, role-based access, patient management, MRI uploads, the analysis workflow and reporting.</li>
+            </ul>
+            <ul class="tags">
+              <li>Python</li><li>Django</li><li>Django REST Framework</li><li>Machine Learning</li>
+            </ul>
+            <div class="card__links">
+              <a class="link" href="https://github.com/deiaamohamed/Brain-Scan-Hub" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
             </div>
-        </section>
+          </div>
+        </article>
 
-        <!-- CONTACT -->
-        <section class="contact-section" id="contact">
-            <div class="contact-glow"></div>
-            <div class="container">
-                <div class="contact-card reveal">
-                    <p class="eyebrow"><span></span> Contact</p>
-                    <h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2>
-                    <p>
-                        I'm currently looking for Frontend or Junior Full-Stack opportunities.
-                        If you have a project or simply want to say hello, feel free to reach out.
-                    </p>
-
-                    <div class="contact-actions">
-                        <a class="btn btn-primary magnetic" href="mailto:alaamohamed19072002@gmail.com">
-                            <i class="fas fa-envelope"></i> Email me
-                        </a>
-                        <a class="btn btn-ghost magnetic" href="https://linkedin.com/in/alaa-mohamed-8326a72a6" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-linkedin-in"></i> LinkedIn
-                        </a>
-                        <a class="btn btn-ghost magnetic" href="https://github.com/Alaamohamed2002" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                    </div>
-                </div>
+        <!-- Kemet -->
+        <article class="card reveal">
+          <a class="card__media" href="https://github.com/Alaamohamed2002/Kemet-Constructing" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/thumbs/kemet.webp" width="1200" height="750" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Kemet-Constructing</h3>
+              <p class="card__year">2025</p>
             </div>
-        </section>
-    </main>
+            <p class="card__role">Freelance · paying client</p>
+            <ul class="card__list">
+              <li>Responsive construction-company website in HTML, CSS and JavaScript, delivered for a paying client on a 2–3 week turnaround.</li>
+            </ul>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li>
+            </ul>
+            <div class="card__links">
+              <a class="link" href="https://github.com/Alaamohamed2002/Kemet-Constructing" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
 
-    <footer class="site-footer">
-        <div class="container">
-            <span>© 2026 Alaa Mohamed</span>
-            <span>Designed & built with HTML, CSS & JavaScript</span>
+        <!-- TaskFlow -->
+        <article class="card reveal">
+          <a class="card__media" href="https://alaamohamed2002.github.io/Frontend-Projects/workflow_Task/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/thumbs/taskflow.webp" width="1200" height="750" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">TaskFlow</h3>
+              <p class="card__year">2024–2025</p>
+            </div>
+            <p class="card__role">Frontend · browser app</p>
+            <ul class="card__list">
+              <li>Task creation, priorities, due dates, filtering and statistics, with everything persisted in Local Storage.</li>
+            </ul>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Local Storage</li>
+            </ul>
+            <div class="card__links">
+              <a class="link" href="https://alaamohamed2002.github.io/Frontend-Projects/workflow_Task/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+              <a class="link link--quiet" href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/workflow_Task" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Alaa-DASH -->
+        <article class="card reveal">
+          <a class="card__media" href="https://alaamohamed2002.github.io/Frontend-Projects/Alaa-DASH/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/thumbs/alaa-dash.webp" width="1200" height="750" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">Alaa-DASH</h3>
+              <p class="card__year">2024–2025</p>
+            </div>
+            <p class="card__role">Frontend · dashboard UI</p>
+            <ul class="card__list">
+              <li>Responsive admin dashboard with sidebar navigation, statistics, tables and reusable UI sections.</li>
+            </ul>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li>
+            </ul>
+            <div class="card__links">
+              <a class="link" href="https://alaamohamed2002.github.io/Frontend-Projects/Alaa-DASH/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+              <a class="link link--quiet" href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/Alaa-DASH" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- BlueTech -->
+        <article class="card reveal">
+          <a class="card__media" href="https://alaamohamed2002.github.io/Frontend-Projects/BlueTech/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/thumbs/bluetech.webp" width="1200" height="750" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">BlueTech</h3>
+              <p class="card__year">2024</p>
+            </div>
+            <p class="card__role">Frontend · business landing page</p>
+            <ul class="card__list">
+              <li>Business landing page with service and pricing sections, built to stay readable at every width.</li>
+            </ul>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li>
+            </ul>
+            <div class="card__links">
+              <a class="link" href="https://alaamohamed2002.github.io/Frontend-Projects/BlueTech/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+              <a class="link link--quiet" href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/BlueTech" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- AlAhly -->
+        <article class="card reveal">
+          <a class="card__media" href="https://alaamohamed2002.github.io/Frontend-Projects/AlahlyWebsiteTest/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/thumbs/alahly.webp" width="1200" height="750" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <div class="card__top">
+              <h3 class="card__title">AlAhly Club</h3>
+              <p class="card__year">2024</p>
+            </div>
+            <p class="card__role">Frontend · football club site</p>
+            <ul class="card__list">
+              <li>Football club site with structured sections, galleries and CSS animations.</li>
+            </ul>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Animations</li>
+            </ul>
+            <div class="card__links">
+              <a class="link" href="https://alaamohamed2002.github.io/Frontend-Projects/AlahlyWebsiteTest/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+              <a class="link link--quiet" href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/AlahlyWebsiteTest" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="work__more reveal">
+        TaskFlow, Alaa-DASH, BlueTech and AlAhly live in one collection:
+        <a class="link" href="https://github.com/Alaamohamed2002/Frontend-Projects" target="_blank" rel="noopener">Frontend-Projects <span aria-hidden="true">↗</span></a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section section--alt" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div class="about__copy reveal">
+        <p class="kicker"><span>02</span> About</p>
+        <h2 id="about-title">Frontend is where I <em>design</em>; Django is where I <em>finish.</em></h2>
+        <p>I’m a frontend developer with a backend foundation in Python and Django. I build responsive interfaces with HTML5, CSS3, JavaScript and Bootstrap, and Django applications with custom authentication, database models, REST endpoints and AI-assisted features.</p>
+        <p>I’m comfortable with Git, and with taking a feature from database to interface without handing it off halfway. I’m looking for a remote frontend, Django or full-stack role where I can keep doing both.</p>
+      </div>
+
+      <div class="about__side">
+        <div class="panel reveal">
+          <p class="panel__label">Education</p>
+          <p class="panel__big">BSc Computer Science</p>
+          <p class="panel__small">Assiut University · Faculty of Computers and Information, Department of Computer Science · 2021–2025</p>
         </div>
-    </footer>
+        <div class="panel reveal">
+          <p class="panel__label">Languages</p>
+          <p class="panel__big">Arabic <span class="muted">native</span></p>
+          <p class="panel__small">English — B1, working proficiency</p>
+        </div>
+        <div class="panel reveal">
+          <p class="panel__label">How I work</p>
+          <ul class="dots">
+            <li>Problem solving</li>
+            <li>Adaptability</li>
+            <li>Teamwork</li>
+            <li>Fast learning</li>
+            <li>Attention to detail</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script src="main.js"></script>
+  <!-- ================= STACK ================= -->
+  <section class="section" id="stack" aria-labelledby="stack-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker"><span>03</span> Stack</p>
+        <h2 id="stack-title">The tools I actually <em>use.</em></h2>
+      </div>
+
+      <div class="stack">
+        <div class="stack__group reveal">
+          <p class="stack__label">Frontend</p>
+          <ul class="chips">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript (ES6)</li><li>Bootstrap</li><li>Responsive design</li><li>Flexbox</li><li>CSS Grid</li><li>DOM manipulation</li><li>Local Storage</li>
+          </ul>
+        </div>
+        <div class="stack__group reveal">
+          <p class="stack__label">Backend</p>
+          <ul class="chips">
+            <li>Python</li><li>Django</li><li>Django REST Framework</li><li>REST APIs</li><li>Authentication</li><li>Role-based access control</li>
+          </ul>
+        </div>
+        <div class="stack__group reveal">
+          <p class="stack__label">Data &amp; tools</p>
+          <ul class="chips">
+            <li>SQLite</li><li>Database design</li><li>Git</li><li>GitHub</li><li>VS Code</li>
+          </ul>
+        </div>
+        <div class="stack__group reveal">
+          <p class="stack__label">AI &amp; libraries</p>
+          <ul class="chips">
+            <li>Google Gemini API (google-genai)</li><li>ReportLab (PDF generation)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact reveal">
+        <p class="kicker"><span>04</span> Contact</p>
+        <h2 id="contact-title">Got a role, a project, or a <em>question?</em></h2>
+        <p class="contact__sub">I’m open to remote frontend, Django and full-stack roles. The fastest way to reach me is email.</p>
+
+        <div class="contact__row">
+          <a class="btn btn--solid btn--lg" href="mailto:alaamohamed19072002@gmail.com">alaamohamed19072002@gmail.com</a>
+          <button class="btn btn--ghost btn--lg" id="copy-mail" type="button" data-mail="alaamohamed19072002@gmail.com">
+            <span class="copy-label">Copy</span>
+          </button>
+        </div>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+
+        <ul class="contact__links">
+          <li><a class="link" href="https://github.com/Alaamohamed2002" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a class="link" href="https://linkedin.com/in/alaa-mohamed-8326a72a6" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a class="link" href="mailto:alaamohamed19072002@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p>© <span id="year">2026</span> Alaa Mohamed · Assiut, Egypt</p>
+    <p class="foot__note">Hand-built with HTML, CSS, JavaScript and Three.js.</p>
+    <a class="link link--quiet" href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="js/scene.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>

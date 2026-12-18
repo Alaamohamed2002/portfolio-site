@@ -643,6 +643,7 @@ h2 em {
     background: linear-gradient(90deg, transparent 62%, rgba(6, 7, 13, 0.6));
   }
   .card--wide .card__media img { object-position: left top; }
+  .card--wide .card__media--center img { object-position: center top; }
   .card--wide .card__title { font-size: clamp(1.5rem, 2.6vw, 1.85rem); }
 }
 
